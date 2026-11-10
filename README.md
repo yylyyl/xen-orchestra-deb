@@ -8,10 +8,17 @@ Thanks for the inspiration and work from [ronivay/XenOrchestraInstallerUpdater](
 
 ## Preparation
 
-Install redis server **by yourself**, locally or on an external server. For example:
+**Install redis server by yourself**, locally or on an external server. For example:
 
 ```
 apt-get install redis-server
+```
+
+Also, **Node.js is not bundled**. Install version 24:
+
+```
+curl -fsSL https://deb.nodesource.com/setup_24.x | bash -
+apt-get install -y nodejs
 ```
 
 ## Installation
